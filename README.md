@@ -46,16 +46,16 @@ onto a white board, filmed from above while it is made, like sand art.
 **The skill alone, for any agent that reads skills**:
 
 ```
-npx claycore skill                     # into ~/.claude/skills/claycore
-npx claycore skill --project           # into ./.claude/skills/claycore
-npx claycore skill --dir <skills dir>  # anywhere else
+npx github:KunalSiyag/claycore skill                     # into ~/.claude/skills/claycore
+npx github:KunalSiyag/claycore skill --project           # into ./.claude/skills/claycore
+npx github:KunalSiyag/claycore skill --dir <skills dir>  # anywhere else
 ```
 
 **A project to work in by hand**:
 
 ```
-npx claycore init my-film                    # a 3D clay world (the default)
-npx claycore init my-board --template board  # a clay picture on a board
+npx github:KunalSiyag/claycore init my-film                    # a 3D clay world (the default)
+npx github:KunalSiyag/claycore init my-board --template board  # a clay picture on a board
 cd my-film && npm install && npm run dev
 ```
 
