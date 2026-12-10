@@ -1,0 +1,15 @@
+{
+  "name": "claycore",
+  "version": "3.2.0",
+  "description": "Real-looking stop-motion claymation in code: plasticine with thumbprints and boil, clay that changes shape every pose, practical light, a macro lens; and clay pictures made on a white board. An agent skill, a Claude Code plugin and a project starter.",
+  "keywords": ["claymation", "stop-motion", "plasticine", "animation", "three.js", "webgl", "agent-skill", "claude-code", "claude-code-plugin", "skill"],
+  "homepage": "https://github.com/KunalSiyag/claycore#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/KunalSiyag/claycore.git" },
+  "bugs": { "url": "https://github.com/KunalSiyag/claycore/issues" },
+  "license": "MIT",
+  "author": "Kunal Siyag",
+  "type": "module",
+  "bin": { "claycore": "cli/claycore.mjs" },
+  "files": ["cli/", "skills/", "commands/", ".claude-plugin/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}

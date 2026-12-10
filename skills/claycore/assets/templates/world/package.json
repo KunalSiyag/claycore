@@ -1,0 +1,8 @@
+{
+  "name": "claycore-world",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1 --port 5173", "build": "vite build" },
+  "dependencies": { "three": "^0.170.0" },
+  "devDependencies": { "vite": "^6.4.6", "vite-plugin-singlefile": "^2.3.4" }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "claycore",
+  "owner": { "name": "Kunal Siyag" },
+  "metadata": { "description": "Real-looking stop-motion claymation in code, and clay pictures made on a white board." },
+  "plugins": [
+    {
+      "name": "claycore",
+      "source": "./",
+      "description": "Stop-motion claymation in code: plasticine surface, boil, clay that changes shape every pose, practical light, macro lens; clay-board pictures.",
+      "version": "3.2.0"
+    }
+  ]
+}

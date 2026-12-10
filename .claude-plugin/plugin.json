@@ -1,0 +1,10 @@
+{
+  "name": "claycore",
+  "version": "3.2.0",
+  "description": "Real-looking stop-motion claymation in code: plasticine with thumbprints and boil, clay that changes shape every pose, practical light and a macro lens; plus clay pictures made on a white board.",
+  "author": { "name": "Kunal Siyag" },
+  "homepage": "https://github.com/KunalSiyag/claycore",
+  "repository": "https://github.com/KunalSiyag/claycore",
+  "license": "MIT",
+  "keywords": ["claymation", "stop-motion", "plasticine", "three.js", "webgl", "animation", "skill"]
+}

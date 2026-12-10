@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Clay board</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111; overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  #hud { position: fixed; left: 16px; bottom: 14px; color: #ddd; font: 13px/1.4 system-ui, sans-serif; opacity: .75; }
+  body.capture #hud { display: none; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="hud">1, 2: choose a piece · Space: pause · R: restart · drag: look around</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
