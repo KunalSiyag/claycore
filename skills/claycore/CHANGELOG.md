@@ -8,8 +8,8 @@
 - **Fix: the 3D templates now carry `clayBody.js`**; `sync-lib.sh` had not been run since 3.0.
 - Capture tools find Chrome or Chromium on Linux, macOS and Windows (`CHROME_PATH` to choose).
 - Templates on Vite 6.
-- Packaged as a Claude Code plugin (`/clay-new`) and an npm package (`npx claycore init`,
-  `npx claycore skill`).
+- Packaged as a Claude Code plugin (`/clay-new`) and a CLI run from GitHub
+  (`npx github:KunalSiyag/claycore init`, `npx github:KunalSiyag/claycore skill`).
 
 ## 3.1.0
 

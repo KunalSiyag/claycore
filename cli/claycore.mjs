@@ -54,12 +54,13 @@ function help() {
   console.log(`claycore ${version}: real-looking stop-motion claymation in code
 
 Usage
-  npx claycore init [folder] [--template world|tabletop|scene|game|board] [--force]
+  npx github:KunalSiyag/claycore init [folder] [--template world|tabletop|scene|game|board] [--force]
                                                       start a project (default: world)
-  npx claycore skill [--project | --dir <skills dir>] [--force]
+  npx github:KunalSiyag/claycore skill [--project | --dir <skills dir>] [--force]
                                                       install the skill for your agent
                                                       (default ~/.claude/skills; --project: ./.claude/skills)
-  npx claycore path                                   print where the skill files are
+  npx github:KunalSiyag/claycore path
+                                                      print where the skill files are
 
 Claude Code plugin (the skill + /clay-new):
   /plugin marketplace add KunalSiyag/claycore
